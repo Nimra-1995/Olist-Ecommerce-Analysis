@@ -83,11 +83,9 @@ The dataset contains information about orders, customers, products, payments, re
 
 Initial dashboard completed. Further improvements and analysis may be added.
 
-
-
-
-
 \## Dashboard Preview
+
+
 
 !\[Olist Power BI Dashboard](Screenshots/dashboard-overview.png)
 
