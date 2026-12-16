@@ -87,13 +87,7 @@ Initial dashboard completed. Further improvements and analysis may be added.
 
 
 
-\---
-
-
-
-\## Dashboard Preview
-
-
+\##Dashboard Preview
 
 !\[Olist Power BI Dashboard](Screenshots/dashboard-overview.png)
 
